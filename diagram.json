@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Jordan Willian",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb3",
+      "top": 82.5,
+      "left": 89.7,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": -81.56, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 131,
+      "left": 412.8,
+      "attrs": { "color": "red", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 63.8,
+      "left": 412.8,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    { "type": "wokwi-dip-switch-8", "id": "sw1", "top": -70.5, "left": 289.5, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "bb3:bp.1", "red", [ "h-14.21", "v-48", "h182.4", "v75.2" ] ],
+    [ "esp:GND.2", "bb3:bn.1", "black", [ "h14.44", "v-38.4", "h104.3" ] ],
+    [ "bb3:bp.25", "bb3:tp.25", "red", [ "h0.9", "v40", "h173.1" ] ],
+    [ "bb3:bn.25", "bb3:tn.25", "black", [ "h1.3", "v49.6", "h172.8" ] ],
+    [ "esp:18", "bb3:7b.j", "green", [ "h0" ] ],
+    [ "btn2:2.r", "bb3:7b.f", "green", [ "h0.2", "v29", "h-76.8", "v-19.2" ] ],
+    [ "esp:19", "bb3:14b.j", "cyan", [ "h24.04", "v19.2", "h158.36" ] ],
+    [ "btn1:2.r", "bb3:14b.f", "cyan", [ "h9.8", "v29", "h-76.8", "v-19.2" ] ],
+    [ "bb3:tn.3", "btn2:1.l", "black", [ "h0" ] ],
+    [ "bb3:tn.8", "btn1:1.l", "black", [ "h0" ] ],
+    [ "esp:22", "bb3:4b.j", "yellow", [ "h38.4", "v28.8", "h0" ] ],
+    [ "esp:21", "bb3:5b.j", "magenta", [ "h28.8", "v0", "h0", "v9.6" ] ],
+    [ "sw1:2a", "bb3:5b.f", "magenta", [ "v19.2", "h-57.6" ] ],
+    [ "sw1:1a", "bb3:4b.g", "yellow", [ "v0", "h-67.2" ] ],
+    [ "sw1:1b", "bb3:tp.1", "red", [ "v-28.5", "h115.2", "v153.6", "h-9.6" ] ],
+    [ "sw1:2b", "bb3:tp.2", "red", [ "v-18.9", "h124.8", "v115.2", "h-38.4", "v38.4" ] ]
+  ],
+  "dependencies": {}
+}
