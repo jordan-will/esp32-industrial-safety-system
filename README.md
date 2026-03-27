@@ -8,9 +8,7 @@ The system was developed using the ESP-IDF framework and structured following mo
 
 ## Demo
 
-<p align="center">
-  <img src="./demo.gif" alt="System Demo" width="600">
-</p>
+You can see the demonstration on [YouTube](https://youtu.be/ihRqVvMXJfU).
 
 
 ## Features
